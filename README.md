@@ -106,6 +106,7 @@ _Nothing yet — be the first! Send a PR._
 
 ## Community projects
 
+- [**GrexLabs**](https://grexlabs.in) — Hosted OpenAI-compatible gateway for 304 models from 25 labs; 21 keyless free models, no card.
 _Nothing yet — open a PR to add yours._ We highlight projects that are MIT/Apache-licensed, genuinely useful, and have at least basic docs.
 
 ## Contributing
