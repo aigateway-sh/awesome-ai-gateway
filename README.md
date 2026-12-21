@@ -67,6 +67,7 @@ Drop-in OpenAI-compatible — point the base URL at `https://api.aigateway.sh/v1
 
 ## Eval, gateway, and ops tools
 
+- [**ai-panel**](https://github.com/ai-dashboad/ai-panel) — MIT-licensed, self-hosted AI API gateway and token relay in Go (Kratos) and React, with OpenAI and Anthropic compatibility, upstream key-pool failover, rate limits, and prepaid usage billing.
 - [**Promptfoo**](https://promptfoo.dev) — `providers: ['openai:chat:anthropic/claude-opus-4.7']` with `apiBaseUrl: https://api.aigateway.sh/v1`.
 - [**LiteLLM**](https://github.com/BerriAI/litellm) — add AIgateway as a custom provider; useful for teams already on LiteLLM.
 - [**Langfuse**](https://langfuse.com) — OpenAI-wrapper auto-instruments; points traces at AIgateway transparently.
